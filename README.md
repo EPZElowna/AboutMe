@@ -70,7 +70,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&duration=2500&pause=500&color=9AFF60&center=true&vCenter=true&width=480&lines=Made+with+%E2%9D%A4%EF%B8%8F+and+Lua;©+2025+Femboyhook-Development" alt="footer typing animation">
 </p>
 
-> *(Live stats hidden — see [femboyac.systems/github.html](https://femboyac.systems/github.html) for real-time dashboard)*  
+> *(Live stats hidden — see [femboyac.systems/github.html](https://will-it.fit/index.html) for real-time dashboard)*  
 <p align="center">
   <img src="https://r2.e-z.host/50fb92a6-e986-46a6-8617-7dde41520ba2/e8z6f7rt.png" width="100%" alt="banner">
 </p>
